@@ -1,0 +1,6 @@
+2026-12-21 17:20:47 +03  plan written, sha256 85339f1e1f64976e4a4a4c528be9c4fca84d12d3bbeeab8648e01e019c5242b8
+2026-12-21 17:20:58 +03  confirm started, sha256 85339f1e1f64976e4a4a4c528be9c4fca84d12d3bbeeab8648e01e019c5242b8
+2026-12-21 17:58:41 +03  sensitivity started, sha256 85339f1e1f64976e4a4a4c528be9c4fca84d12d3bbeeab8648e01e019c5242b8
+2026-12-21 18:00:04 +03  deviation: first sensitivity attempt aborted (scale 0.5 gave negative incremental charges, caught by the monotone-time check); fixed by scaling the whole decision cost (base included); partial rows discarded (sensitivity_failed_partial.csv); confirmation and plan unchanged
+2026-12-21 18:00:05 +03  sensitivity started, sha256 85339f1e1f64976e4a4a4c528be9c4fca84d12d3bbeeab8648e01e019c5242b8
+2026-12-22 01:09:15 +03  r3 clarification (appended; the entries above are kept as recorded): the corrected sensitivity scales the Risk-cache base-cost coefficients and every estimator increment, not the fixed 0.1 ms overhead or the 3.2 us slack charge; the file sensitivity_failed_partial.csv named above was not found when the archive was assembled, and no row of the failed attempt is used

@@ -1,0 +1,3 @@
+primary: M = 10, 2000 decisions, pools used 26, scenarios per decision (sum N_j) median 61638, P95 77627, 6 s
+stale_P1: M = 10, 2000 decisions, pools used 27, scenarios per decision (sum N_j) median 68237, P95 82116, 5 s
+stale_P2: M = 10, 2000 decisions, pools used 25, scenarios per decision (sum N_j) median 52089, P95 61771, 5 s

@@ -1,0 +1,70 @@
+{
+ "part_A": {
+  "scales": {
+   "scale25_P2": {
+    "Risk-K128": 0.9192594931358042,
+    "Risk-K512": 0.9099409553972433,
+    "Risk-K2048": 0.8738394405606426,
+    "Empirical-exact": 0.8513832853659864,
+    "Prog-cert": 0.9682455964537747
+   },
+   "scale50_P2": {
+    "Risk-K128": 0.8995835887194341,
+    "Risk-K512": 0.727379183915844,
+    "Risk-K2048": 0.621129433275019,
+    "Empirical-exact": 0.6237981349518202,
+    "Prog-stat": 1.0216819718714945,
+    "Prog-stat-z2": 0.9830915535527156
+   }
+  },
+  "seeds": {
+   "scale25_P2": [
+    9001,
+    9002,
+    9003,
+    9004,
+    9005,
+    9006,
+    9007,
+    9008,
+    9009,
+    9010
+   ],
+   "scale50_P2": [
+    9001,
+    9002,
+    9003,
+    9004,
+    9005
+   ]
+  },
+  "rule": "scale = mean measured policy time / mean modeled charge of the configuration (pilot_r2.csv); applied to Risk-cache base coefficients and estimator increment"
+ },
+ "part_B": {
+  "scenario": "M50_P2",
+  "arms": [
+   "Risk-K128",
+   "Risk-K32",
+   "Risk-adaptive[B=1000,a=0.02,e=4]"
+  ],
+  "scales": [
+   0.5,
+   2.0
+  ],
+  "seeds": [
+   9401,
+   9402,
+   9403,
+   9404,
+   9405,
+   9406,
+   9407,
+   9408,
+   9409,
+   9410
+  ]
+ },
+ "analysis": "descriptive: per configuration, mean DMR and dispatcher busy fraction at scale 1 (archived pilot / confirmation) and at the sensitivity scale; number of seeds with busy fraction >= 0.99; part B: adaptive minus best fixed K, paired mean DMR over the ten seeds with a 95% percentile bootstrap interval, at each scale. No hypothesis test.",
+ "written_at": "2026-12-22 00:55:39 +03",
+ "simulator": "3.1-cata-r1"
+}

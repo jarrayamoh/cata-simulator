@@ -1,0 +1,2 @@
+E5a: 120 of 120 isolated runs reproduce the r4 E2 DMR exactly
+E5d: 140 of 140 stress reruns reproduce the archived DMR (140 reruns in total)

@@ -1,0 +1,6 @@
+scale100_P2 24
+scale100_P2 543
+scale100_P2 1076
+scale100_P2 1526
+scale100_P2 1552
+scale100_P2 1894

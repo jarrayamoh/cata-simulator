@@ -1,0 +1,78 @@
+{
+ "purpose": "r5 follow-up to the review of r4: isolated timing and matched-cost replay of the factorial (M3/M4), K512 at base charge (M5), queue diagnostics for the cost-stress cases (M2)",
+ "E5a": {
+  "scenarios": [
+   "fx:M25_rho0.3",
+   "fx:M25_rho0.45",
+   "fx:M50_rho0.3",
+   "fx:M50_rho0.45"
+  ],
+  "caps": [
+   2000,
+   8000
+  ],
+  "policies": [
+   "Risk-K128",
+   "Risk-K512",
+   "Empirical-exact"
+  ],
+  "seeds": [
+   9501,
+   9502,
+   9503,
+   9504,
+   9505
+  ],
+  "protocol": "single process, serial, nothing else running; numerical libraries limited to one thread; log_tasks full"
+ },
+ "E5b": {
+  "rule": "scale = mean over the five seeds of measured time / mean over the five seeds of modeled charge, per (scenario, cap, policy), applied to the Risk-cache base cost and the estimator increment (the 0.1 ms fixed overhead unchanged); same seeds; reported beside the frozen-charge r4 E2 runs",
+  "contrasts": "each arm minus K128 at its own scale, seed-paired, 95% percentile bootstrap"
+ },
+ "E5c": {
+  "scenarios": [
+   "pl:stale_P2",
+   "pl:scale25_P2"
+  ],
+  "policy": "K512@base",
+  "seeds": [
+   9001,
+   9002,
+   9003,
+   9004,
+   9005,
+   9006,
+   9007,
+   9008,
+   9009,
+   9010
+  ],
+  "contrasts": [
+   "Exact@base - K512@base",
+   "Oracle@base - Exact@base",
+   "K512@base - Risk-K512"
+  ]
+ },
+ "E5d": {
+  "scenario": "p2:M50_P2",
+  "scales": [
+   0.5,
+   2.0
+  ],
+  "seeds": [
+   9401,
+   9402,
+   9403,
+   9404,
+   9405,
+   9406,
+   9407,
+   9408,
+   9409,
+   9410
+  ],
+  "arms": "adaptive, best fixed (K128), Risk-K32, slack-only, backlog-only, the two selected r4 controls",
+  "check": "DMR must reproduce the archived r3 and r4 stress runs"
+ },
+ "descriptive": true
+}

@@ -1,0 +1,3 @@
+scale25_P2: M = 25, 2000 decisions, pools used 27, scenarios per decision (sum N_j) median 152918, P95 170064, 5 s
+scale50_P2: M = 50, 2000 decisions, pools used 28, scenarios per decision (sum N_j) median 1511424, P95 1648107, 20 s
+scale100_P2: M = 100, 2000 decisions, pools used 28, scenarios per decision (sum N_j) median 12558829, P95 13712361, 66 s

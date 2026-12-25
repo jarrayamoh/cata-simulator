@@ -1,0 +1,150 @@
+{
+ "E1": {
+  "seeds": [
+   9401,
+   9402,
+   9403
+  ]
+ },
+ "E2": {
+  "caps": [
+   2000,
+   8000
+  ],
+  "policies": [
+   "Risk-K128",
+   "Risk-K512",
+   "Empirical-exact"
+  ],
+  "seeds": [
+   9501,
+   9502,
+   9503,
+   9504,
+   9505
+  ]
+ },
+ "E3": {
+  "scenarios": [
+   "stale_P2",
+   "scale25_P2"
+  ],
+  "policies": [
+   "Oracle@base",
+   "Oracle@exact-cost",
+   "Exact@base"
+  ],
+  "seeds": [
+   9001,
+   9002,
+   9003,
+   9004,
+   9005,
+   9006,
+   9007,
+   9008,
+   9009,
+   9010
+  ]
+ },
+ "E4a": {
+  "seeds": [
+   9301,
+   9302,
+   9303,
+   9304,
+   9305,
+   9306,
+   9307,
+   9308
+  ],
+  "thresh": [
+   "Thresh[K=512,q=0]",
+   "Thresh[K=512,q=2]",
+   "Thresh[K=512,q=8]",
+   "Thresh[K=2048,q=0]",
+   "Thresh[K=2048,q=2]",
+   "Thresh[K=2048,q=8]"
+  ],
+  "ufb": [
+   "UtilFB[u=0.2]",
+   "UtilFB[u=0.35]",
+   "UtilFB[u=0.5]"
+  ],
+  "rule": "per family, lowest DMR averaged over the four tuning scenarios; ties within 0.1 pp go to the lower mean dispatcher utilization"
+ },
+ "E4b": {
+  "seeds": [
+   9401,
+   9402,
+   9403,
+   9404,
+   9405,
+   9406,
+   9407,
+   9408,
+   9409,
+   9410,
+   9411,
+   9412,
+   9413,
+   9414,
+   9415,
+   9416,
+   9417,
+   9418,
+   9419,
+   9420,
+   9421,
+   9422,
+   9423,
+   9424,
+   9425
+  ]
+ },
+ "E4c": {
+  "seeds": [
+   9601,
+   9602,
+   9603,
+   9604,
+   9605,
+   9606,
+   9607,
+   9608,
+   9609,
+   9610
+  ],
+  "KM": 256
+ },
+ "E4d": {
+  "seeds": [
+   9401,
+   9402,
+   9403,
+   9404,
+   9405,
+   9406,
+   9407,
+   9408,
+   9409,
+   9410
+  ],
+  "scales": [
+   0.5,
+   2.0
+  ]
+ },
+ "E4e": {
+  "seeds": [
+   9401,
+   9402,
+   9403,
+   9404,
+   9405
+  ]
+ },
+ "analysis": "all descriptive; paired mean differences with 95% percentile bootstrap intervals over seeds; no hypothesis tests; no change to the frozen Phase 2 plan or its verdicts",
+ "simulator": "3.1-cata-r1",
+ "doc": "r4 (independent review of r3): narrow mechanism, validation and control experiments. All results descriptive.\n\nStages (python r4.py <stage>):\n  plan     write results/r4/plan.json once and hash it, before any r4 run\n  run1     E1 (Phase 2 full-policy cost validation), E2 (factorial), E3 (mechanism), E4a (tuning of new controls)\n  select   apply the declared selection rule to E4a; write results/r4/selection.json once and hash it\n  run2     E4b (new controls on confirmation seeds), E4c (held-out 35 nodes), E4d (cost stress), E4e (longer window)\n  analyze  summaries -> results/r4/*.csv\n\nE1  Phase 2 arms of the frozen plan, four tuning scenarios, confirmation seeds 9401-9403, float64 task logs:\n    per-task modeled charge vs measured policy time (cold = first 50 decisions of a run, warm = the rest),\n    quantiles, conditional on dispatcher backlog q0; raw negative increments counted; ordered audit traces.\nE2  Factorial: M in {25, 50} x per-pool cap {2000, 8000} rows x rho in {0.30, 0.45}; K128, K512, exact; seeds\n    9501-9505; windows 5 / 15 s; the cap changes both the risk model and the cost (rows read).\nE3  Mechanism (Phase 1 pilot scenarios 10 / 2 s and 25 / 2 s, pilot seeds 9001-9010): true-state one-step oracle\n    charged the base cost or exact's modeled cost; exact empirical choice charged the base cost; paired with the\n    archived pilot arms (K32, K512, exact). Plus the certified evaluator with eps = 0.05 at 10 / 2 s.\nE4a Tuning (seeds 9301-9308, four Phase 2 tuning scenarios): backlog-threshold switch K = Khi if q0 <= theta else 32,\n    Khi {512, 2048} x theta {0, 2, 8}; utilization feedback with target {0.2, 0.35, 0.5}. Selection rule (as in\n    Phase 2): lowest mean DMR over the four scenarios, ties within 0.1 pp to the lower mean utilization; one setting\n    per family.\nE4b Selected controls on confirmation seeds 9401-9425, four tuning scenarios (paired with archived arms).\nE4c Held-out size: 35 nodes (28 edge, 7 cloud), P = 2 s, rho = 0.45, windows 5 / 15, seeds 9601-9610; arms: frozen\n    adaptive, backlog-only, the two selected controls, K(M) = 256 (log-linear interpolation of the tuned K between\n    25 nodes (512) and 50 nodes (128), rounded in log2), global K128, K32. Cost coefficients for M = 35 are linearly\n    interpolated between the 25- and 50-node fits (explicit, logged).\nE4d Cost stress at 50 nodes, scales 0.5 and 2 (base and increments), seeds 9401-9410: slack-only, backlog-only and the\n    two selected controls (the archived r3 runs cover adaptive, K128 and K32).\nE4e Longer window: 25 nodes, base load, measurement 45 s after 5 s warm-up; adaptive and K512; seeds 9401-9405.\n"
+}

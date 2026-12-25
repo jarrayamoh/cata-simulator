@@ -1,0 +1,9 @@
+2026-12-22 13:58:45 +03  plan.json written, sha256 c9e7b9046316249894a15aabcadba5277280d2395b18630bae752c05359406b2
+2026-12-22 13:58:53 +03  E5a started, plan sha256 c9e7b9046316249894a15aabcadba5277280d2395b18630bae752c05359406b2
+2026-12-22 14:23:30 +03  E5a finished
+2026-12-22 14:23:44 +03  E5b started, plan sha256 c9e7b9046316249894a15aabcadba5277280d2395b18630bae752c05359406b2; scales {"fx:M25_rho0.3|2000|Empirical-exact": 0.8046, "fx:M25_rho0.3|2000|Risk-K128": 0.8796, "fx:M25_rho0.3|2000|Risk-K512": 0.8885, "fx:M25_rho0.3|8000|Empirical-exact": 1.063, "fx:M25_rho0.3|8000|Risk-K128": 0.9768, "fx:M25_rho0.3|8000|Risk-K512": 1.0972, "fx:M25_rho0.45|2000|Empirical-exact": 0.7859, "fx:M25_rho0.45|2000|Risk-K128": 0.9041, "fx:M25_rho0.45|2000|Risk-K512": 0.9706, "fx:M25_rho0.45|8000|Empirical-exact": 1.0526, "fx:M25_rho0.45|8000|Risk-K128": 1.0165, "fx:M25_rho0.45|8000|Risk-K512": 1.2509, "fx:M50_rho0.3|2000|Empirical-exact": 0.6564, "fx:M50_rho0.3|2000|Risk-K128": 0.7739, "fx:M50_rho0.3|2000|Risk-K512": 0.5534, "fx:M50_rho0.3|8000|Empirical-exact": 0.5637, "fx:M50_rho0.3|8000|Risk-K128": 0.9136, "fx:M50_rho0.3|8000|Risk-K512": 0.6365, "fx:M50_rho0.45|2000|Empirical-exact": 0.6283, "fx:M50_rho0.45|2000|Risk-K128": 0.6955, "fx:M50_rho0.45|2000|Risk-K512": 0.456, "fx:M50_rho0.45|8000|Empirical-exact": 0.5413, "fx:M50_rho0.45|8000|Risk-K128": 0.8334, "fx:M50_rho0.45|8000|Risk-K512": 0.7264}
+2026-12-22 14:36:27 +03  E5b finished
+2026-12-22 14:36:28 +03  E5c started, plan sha256 c9e7b9046316249894a15aabcadba5277280d2395b18630bae752c05359406b2
+2026-12-22 14:36:46 +03  E5c finished
+2026-12-22 14:36:47 +03  E5d started, plan sha256 c9e7b9046316249894a15aabcadba5277280d2395b18630bae752c05359406b2
+2026-12-22 14:48:47 +03  E5d finished

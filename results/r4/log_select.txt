@@ -1,0 +1,153 @@
+{
+ "thresh": "Thresh[K=512,q=0]",
+ "ufb": "UtilFB[u=0.2]",
+ "tuning_means": [
+  {
+   "scenario": "p2:M10_P2",
+   "policy": "Thresh[K=2048,q=0]",
+   "DMR": 0.177808,
+   "sched_util": 0.118992
+  },
+  {
+   "scenario": "p2:M10_P2",
+   "policy": "Thresh[K=2048,q=2]",
+   "DMR": 0.178483,
+   "sched_util": 0.123198
+  },
+  {
+   "scenario": "p2:M10_P2",
+   "policy": "Thresh[K=2048,q=8]",
+   "DMR": 0.178483,
+   "sched_util": 0.123198
+  },
+  {
+   "scenario": "p2:M10_P2",
+   "policy": "Thresh[K=512,q=0]",
+   "DMR": 0.181977,
+   "sched_util": 0.047305
+  },
+  {
+   "scenario": "p2:M10_P2",
+   "policy": "Thresh[K=512,q=2]",
+   "DMR": 0.179223,
+   "sched_util": 0.048104
+  },
+  {
+   "scenario": "p2:M10_P2",
+   "policy": "Thresh[K=512,q=8]",
+   "DMR": 0.179223,
+   "sched_util": 0.048104
+  },
+  {
+   "scenario": "p2:M10_P2",
+   "policy": "UtilFB[u=0.2]",
+   "DMR": 0.177949,
+   "sched_util": 0.120024
+  },
+  {
+   "scenario": "p2:M10_P2",
+   "policy": "UtilFB[u=0.35]",
+   "DMR": 0.178483,
+   "sched_util": 0.123198
+  },
+  {
+   "scenario": "p2:M10_P2",
+   "policy": "UtilFB[u=0.5]",
+   "DMR": 0.178483,
+   "sched_util": 0.123198
+  },
+  {
+   "scenario": "p2:M10_P2_rho70",
+   "policy": "Thresh[K=2048,q=0]",
+   "DMR": 0.534959,
+   "sched_util": 0.170771
+  },
+  {
+   "scenario": "p2:M10_P2_rho70",
+   "policy": "Thresh[K=2048,q=2]",
+   "DMR": 0.532448,
+   "sched_util": 0.180874
+  },
+  {
+   "scenario": "p2:M10_P2_rho70",
+   "policy": "Thresh[K=2048,q=8]",
+   "DMR": 0.533185,
+   "sched_util": 0.180994
+  },
+  {
+   "scenario": "p2:M10_P2_rho70",
+   "policy": "Thresh[K=512,q=0]",
+   "DMR": 0.538372,
+   "sched_util": 0.068865
+  },
+  {
+   "scenario": "p2:M10_P2_rho70",
+   "policy": "Thresh[K=512,q=2]",
+   "DMR": 0.539462,
+   "sched_util": 0.070668
+  },
+  {
+   "scenario": "p2:M10_P2_rho70",
+   "policy": "Thresh[K=512,q=8]",
+   "DMR": 0.538756,
+   "sched_util": 0.07067
+  },
+  {
+   "scenario": "p2:M10_P2_rho70",
+   "policy": "UtilFB[u=0.2]",
+   "DMR": 0.534421,
+   "sched_util": 0.138043
+  },
+  {
+   "scenario": "p2:M10_P2_rho70",
+   "policy": "UtilFB[u=0.35]",
+   "DMR": 0.534274,
+   "sched_util": 0.180215
+  },
+  {
+   "scenario": "p2:M10_P2_rho70",
+   "policy": "UtilFB[u=0.5]",
+   "DMR": 0.534274,
+   "sched_util": 0.180994
+  },
+  {
+   "scenario": "p2:M25_P2",
+   "policy": "Thresh[K=2048,q=0]",
+   "DMR": 0.186436,
+   "sched_util": 0.532381
+  },
+  {
+   "scenario": "p2:M25_P2",
+   "policy": "Thresh[K=2048,q=2]",
+   "DMR": 0.185419,
+   "sched_util": 0.613394
+  },
+  {
+   "scenario": "p2:M25_P2",
+   "policy": "Thresh[K=2048,q=8]",
+   "DMR": 0.198631,
+   "sched_util": 0.645565
+  },
+  {
+   "scenario": "p2:M25_P2",
+   "policy": "Thresh[K=512,q=0]",
+   "DMR": 0.176603,
+   "sched_util": 0.220441
+  },
+  {
+   "scenario": "p2:M25_P2",
+   "policy": "Thresh[K=512,q=2]",
+   "DMR": 0.17469,
+   "sched_util": 0.241315
+  },
+  {
+   "scenario": "p2:M25_P2",
+   "policy": "Thresh[K=512,q=8]",
+   "DMR": 0.174009,
+   "sched_util": 0.241935
+  },
+  {
+   "scenario": "p2:M25_P2",
+   "policy": "UtilFB[u=0.2]",
+   "DMR": 0.1
+7863b73ab537eb44d4bd1c19719a78db11bc902445e0f0ce0cff53c5b36a9dbb

@@ -1,0 +1,6 @@
+{"scenario": "p2:M50_P2", "policy": "Risk-K128", "seed": 9401, "gc": "on", "charge_mean": 0.6630, "time_mean": 0.7033, "time_p50": 0.6954, "time_p95": 0.7795, "time_p99": 1.1061}
+{"scenario": "p2:M50_P2", "policy": "Risk-K128", "seed": 9401, "gc": "off", "charge_mean": 0.6630, "time_mean": 0.6763, "time_p50": 0.6797, "time_p95": 0.7341, "time_p99": 0.7591}
+{"scenario": "p2:M25_P2", "policy": "Risk-adaptive[B=1000,a=0.02,e=4]", "seed": 9401, "gc": "on", "charge_mean": 0.6299, "time_mean": 0.7083, "time_p50": 0.7207, "time_p95": 0.9214, "time_p99": 1.4147}
+{"scenario": "p2:M25_P2", "policy": "Risk-adaptive[B=1000,a=0.02,e=4]", "seed": 9401, "gc": "off", "charge_mean": 0.6299, "time_mean": 0.6603, "time_p50": 0.6850, "time_p95": 0.8226, "time_p99": 1.0652}
+{"scenario": "p2:M10_P2", "policy": "Risk-K1024", "seed": 9401, "gc": "on", "charge_mean": 0.4763, "time_mean": 0.4174, "time_p50": 0.4137, "time_p95": 0.4796, "time_p99": 0.5636}
+{"scenario": "p2:M50_P2", "policy": "Risk-K512", "charge_mean": 2.1367, "time_mean": 2.1401, "time_p50": 1.9969, "time_p95": 3.4124, "time_p99": 3.7237, "gc": "on", "seed": 9401}

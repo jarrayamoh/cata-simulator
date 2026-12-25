@@ -1,0 +1,32 @@
+{
+ "stale_P2|Risk-K512": [
+  0,
+  -29,
+  "center"
+ ],
+ "stale_P2|Prog-stat-z2": [
+  5,
+  28,
+  "center"
+ ],
+ "stale_P2|Prog-stat": [
+  2,
+  -37,
+  "center"
+ ],
+ "stale_P2|Empirical-exact": [
+  6,
+  9,
+  "left"
+ ],
+ "stale_P2|Risk-K2048": [
+  8,
+  -4,
+  "left"
+ ],
+ "stale_P2|Risk-K128": [
+  7,
+  13,
+  "left"
+ ]
+}
